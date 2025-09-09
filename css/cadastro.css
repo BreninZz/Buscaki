@@ -1,0 +1,246 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f2f5;
+}
+
+.container {
+    display: flex;
+    width: 90%;
+    max-width: 1200px;
+    height: 700px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.left-panel {
+    flex: 1;
+    background-color: #7b96d4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.form-content {
+    color: white;
+    text-align: center;
+    max-width: 380px;
+    width: 100%;
+}
+
+.form-content h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.form-content p {
+    font-size: 1em;
+    margin-bottom: 30px;
+}
+
+.form-content .link {
+    color: #ffe8d9;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.form-content .link:hover {
+    color: #ffcc99;
+}
+
+.input-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.95em;
+    font-weight: 600;
+}
+
+.input-group input {
+    width: calc(100% - 24px);
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1em;
+    background-color: rgba(255, 255, 255, 0.9);
+    color: #333;
+    transition: background-color 0.2s ease;
+}
+
+.input-group input::placeholder {
+    color: #888;
+}
+
+.input-group input:focus {
+    outline: none;
+    background-color: white;
+}
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    font-size: 0.9em;
+}
+
+.checkbox-container {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    user-select: none;
+}
+
+.checkbox-container input {
+    margin-right: 8px;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    width: 18px;
+    height: 18px;
+    border: 2px solid white;
+    border-radius: 4px;
+    background-color: transparent;
+    position: relative;
+    cursor: pointer;
+}
+
+.checkbox-container input:checked {
+    background-color: white;
+    border-color: white;
+}
+
+.checkbox-container input:checked::before {
+    content: '\2713';
+    font-size: 14px;
+    color: #A99BE8;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+    margin-bottom: 15px;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.primary-btn {
+    background-color: #FF6600;
+    color: white;
+}
+
+.primary-btn:hover {
+    background-color: #e65c00;
+}
+
+.google-btn {
+    background-color: white;
+    color: #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 1em;
+    padding: 12px;
+}
+
+.google-btn img {
+    width: 20px;
+    height: 20px;
+}
+
+.google-btn:hover {
+    background-color: #f0f0f0;
+}
+
+.right-panel {
+    flex: 1;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.buscaki-text-logo {
+    font-family: 'Poppins', Arial, sans-serif;
+    font-size: 6em;
+    font-weight: 700;
+    color: #FF6600;
+    text-transform: lowercase;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.buscaki-text-logo::after {
+    content: '';
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    background-color: #FF6600;
+    border-radius: 50%;
+    position: absolute;
+    right: -25px;
+    top: 25px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        height: auto;
+        width: 100%;
+        border-radius: 0;
+    }
+
+    .left-panel, .right-panel {
+        flex: none;
+        width: 100%;
+        min-height: 50vh;
+    }
+
+    .left-panel {
+        padding: 30px 20px;
+    }
+
+    .right-panel {
+        padding: 30px 20px;
+    }
+
+    .buscaki-text-logo {
+        font-size: 4em;
+    }
+    .buscaki-text-logo::after {
+        width: 15px;
+        height: 15px;
+        right: -20px;
+        top: 20px;
+    }
+}

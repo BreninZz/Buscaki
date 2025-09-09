@@ -1,0 +1,156 @@
+/* Importa as fontes do seu arquivo principal */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+/* Estilos para o body, container, header e sidebar, se não estiverem no index.css */
+body {
+    background-color: #f7f7f7;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+}
+
+/* O container do perfil deve ser centralizado e ter um tamanho fixo */
+.container-perfil {
+    max-width: 600px;
+    margin: 50px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.perfil-info {
+    margin-bottom: 20px;
+}
+
+.perfil-foto {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #FF6600;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.nome-usuario {
+    font-size: 2em;
+    font-weight: 700;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.email-usuario {
+    font-size: 1em;
+    color: #888;
+}
+
+.perfil-divider {
+    border: 0;
+    height: 1px;
+    background-color: #e0e0e0;
+    margin: 20px 0;
+}
+
+.opcoes-perfil {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.opcao-card {
+    background-color: #f8f8f8;
+    border: 1px solid #e0e0e0;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: left;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+    cursor: pointer;
+}
+
+.opcao-card:hover {
+    background-color: #f0f0f0;
+    transform: translateY(-2px);
+}
+
+.opcao-card p {
+    margin: 0;
+    color: #555;
+    font-weight: 500;
+}
+
+.opcao-card-excluir {
+    background-color: #f8f8f8;
+    border: 1px solid #e0e0e0;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: left;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+    cursor: pointer;
+    color: #d9534f;
+}
+
+.opcao-card-excluir:hover {
+    background-color: #f0f0f0;
+    transform: translateY(-2px);
+}
+
+.opcao-card-excluir p {
+    margin: 0;
+    font-weight: 500;
+}
+
+.btn-sair {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 30px;
+    background: none;
+    border: none;
+    color: #888;
+    font-size: 1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: color 0.2s ease;
+    text-decoration: none;
+}
+
+.btn-sair:hover {
+    color: #333;
+}
+
+.back-link {
+    color: white;
+    font-size: 1.5em;
+    text-decoration: none;
+}
+
+/* Media query para telas menores */
+@media (max-width: 768px) {
+    .container-perfil {
+        margin: 20px;
+        padding: 20px;
+    }
+
+    .perfil-foto {
+        width: 120px;
+        height: 120px;
+    }
+
+    .nome-usuario {
+        font-size: 1.8em;
+    }
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background-color: #FF6600; /* Garante a cor de fundo laranja */
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 500;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
